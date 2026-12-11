@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520" preserveAspectRatio="xMidYMid slice"><rect width="400" height="520" fill="#e6d7d2"/><path d="M48,520 V218 a152,152 0 0 1 304,0 V520 Z" fill="#f2e7e3"/><rect y="462" width="400" height="58" fill="#ffffff" opacity=".35"/><g transform="translate(200.0,32.0) scale(1.100)">
+<ellipse cx="0" cy="402" rx="62" ry="7" fill="#000" opacity=".10"/>
+<path d="M-27,28 Q-31,-8 0,-8 Q31,-8 27,28 Q44,60 46,104 Q22,128 0,118 Q-22,128 -46,104 Q-44,60 -27,28Z" fill="#8b6b5c"/>
+<rect x="-7.5" y="48" width="15" height="28" rx="5" fill="#c48356"/>
+<path d="M-13.0,200 L-14.0,386" stroke="#4a3a36" stroke-width="19" stroke-linecap="round" fill="none"/>
+<path d="M13.0,200 L14.0,386" stroke="#4a3a36" stroke-width="19" stroke-linecap="round" fill="none"/>
+<ellipse cx="-16.0" cy="394" rx="13" ry="6.5" fill="#4a3a36"/>
+<ellipse cx="16.0" cy="394" rx="13" ry="6.5" fill="#4a3a36"/>
+<path d="M-33.6,86 Q-43.0,136 -40.0,186" stroke="#af6f75" stroke-width="15" stroke-linecap="round" fill="none"/>
+<path d="M-39.5,178 L-40.0,185" stroke="#a75f65" stroke-width="16" stroke-linecap="butt"/>
+<path d="M33.6,86 Q43.0,136 40.0,186" stroke="#af6f75" stroke-width="15" stroke-linecap="round" fill="none"/>
+<path d="M39.5,178 L40.0,185" stroke="#a75f65" stroke-width="16" stroke-linecap="butt"/>
+<circle cx="-40.0" cy="199" r="6.2" fill="#c98d63"/>
+<circle cx="40.0" cy="199" r="6.2" fill="#c98d63"/>
+<polygon points="-9.0,66.0 -38.0,74.0 -41.0,84.0 -39.5,90.0 -38.5,96.0 -37.6,102.0 -36.6,108.0 -35.7,114.0 -34.7,120.0 -33.8,126.0 -32.8,132.0 -31.9,138.0 -30.9,144.0 -30.0,150.0 30.0,150.0 30.9,144.0 31.9,138.0 32.8,132.0 33.8,126.0 34.7,120.0 35.7,114.0 36.6,108.0 37.6,102.0 38.5,96.0 39.5,90.0 41.0,84.0 38.0,74.0 9.0,66.0" fill="#b77d82"/>
+<ellipse cx="0" cy="76" rx="9" ry="6.5" fill="#c48356"/>
+<path d="M-9,76 Q0,84 9,76" stroke="#9f585e" stroke-width="2" fill="none"/>
+<path d="M-26.0,148 L-50.0,330 Q0,338 50.0,330 L26.0,148 Z" fill="#b77d82"/>
+<path d="M-26.0,152 H26.0" stroke="#9b565c" stroke-width="5"/>
+<ellipse cx="0" cy="30" rx="20" ry="25" fill="#c98d63"/>
+<path d="M-26,24 Q-26,-8 0,-8 Q26,-8 26,24 Q22,16 15,10 Q0,4 -15,10 Q-22,16 -26,24Z" fill="#8b6b5c"/>
+<path d="M-26,24 Q-24,56 -10,70 L-20,100 Q-40,86 -43,66 Q-34,52 -26,24Z" fill="#836556"/>
+<path d="M26,24 Q24,56 10,70 L20,100 Q40,86 43,66 Q34,52 26,24Z" fill="#836556"/>
+<path d="M-16,60 Q0,76 16,60 Q22,86 0,96 Q-22,86 -16,60Z" fill="#7a5e51"/>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520" preserveAspectRatio="xMidYMid slice"><rect width="400" height="520" fill="#e3d7cf"/><path d="M48,520 V218 a152,152 0 0 1 304,0 V520 Z" fill="#f0e7e0"/><rect y="462" width="400" height="58" fill="#ffffff" opacity=".35"/><g transform="translate(200.0,32.0) scale(1.100)">
+<ellipse cx="0" cy="402" rx="62" ry="7" fill="#000" opacity=".10"/>
+<path d="M-25,20 Q-32,-8 0,-5 Q32,-8 25,20 Q40,60 32,104 Q22,96 14,108 Q0,98 -14,108 Q-22,96 -32,104 Q-40,60 -25,20Z" fill="#8b6b4a"/>
+<rect x="-7.5" y="48" width="15" height="28" rx="5" fill="#efcbad"/>
+<path d="M-13.0,200 L-14.0,386" stroke="#44464a" stroke-width="19" stroke-linecap="round" fill="none"/>
+<path d="M13.0,200 L14.0,386" stroke="#44464a" stroke-width="19" stroke-linecap="round" fill="none"/>
+<ellipse cx="-16.0" cy="394" rx="13" ry="6.5" fill="#44464a"/>
+<ellipse cx="16.0" cy="394" rx="13" ry="6.5" fill="#44464a"/>
+<path d="M-26.0,148 L-58.0,372 Q0,379 58.0,372 L26.0,148 Z" fill="#44464a"/>
+<rect x="-26.0" y="145" width="52.0" height="6" fill="#3a3c3f"/>
+<path d="M-33.6,86 Q-43.0,136 -40.0,186" stroke="#af6548" stroke-width="15" stroke-linecap="round" fill="none"/>
+<path d="M-39.5,178 L-40.0,185" stroke="#97573e" stroke-width="16" stroke-linecap="butt"/>
+<path d="M33.6,86 Q43.0,136 40.0,186" stroke="#af6548" stroke-width="15" stroke-linecap="round" fill="none"/>
+<path d="M39.5,178 L40.0,185" stroke="#97573e" stroke-width="16" stroke-linecap="butt"/>
+<circle cx="-40.0" cy="199" r="6.2" fill="#f3d9c3"/>
+<circle cx="40.0" cy="199" r="6.2" fill="#f3d9c3"/>
+<polygon points="-9.0,66.0 -38.0,74.0 -41.0,84.0 -39.5,90.0 -38.4,96.0 -37.4,102.0 -36.4,108.0 -35.3,114.0 -34.3,120.0 -33.3,126.0 -32.3,132.0 -31.2,138.0 -30.2,144.0 -29.2,150.0 -30.7,156.0 -32.3,162.0 -33.8,168.0 -35.4,174.0 -36.9,180.0 -38.5,186.0 -39.5,190.0 39.5,190.0 38.5,186.0 36.9,180.0 35.4,174.0 33.8,168.0 32.3,162.0 30.7,156.0 29.2,150.0 30.2,144.0 31.2,138.0 32.3,132.0 33.3,126.0 34.3,120.0 35.3,114.0 36.4,108.0 37.4,102.0 38.4,96.0 39.5,90.0 41.0,84.0 38.0,74.0 9.0,66.0" fill="#b86f52"/>
+<rect x="-11" y="56" width="22" height="24" rx="6" fill="#ba7256"/>
+<path d="M-11,64 H11" stroke="#97573e" stroke-width="1.3"/>
+<ellipse cx="0" cy="30" rx="20" ry="25" fill="#f3d9c3"/>
+<path d="M-24,30 Q-26,-6 0,-6 Q26,-6 24,30 Q22,12 8,8 Q-10,6 -24,30Z" fill="#8b6b4a"/>
+</g></svg>

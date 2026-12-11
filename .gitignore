@@ -1,0 +1,6 @@
+out/
+lib/*.jar
+.env
+*.log
+.idea/
+.vscode/

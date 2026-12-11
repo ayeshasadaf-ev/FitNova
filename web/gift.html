@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>A gift for you | FitNova</title>
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"></head>
+<body><header class="topbar"><a class="brand" href="/"><span class="brand-mark">F</span><span>fitnova<small>FASHION INTELLIGENCE</small></span></a></header>
+<main><section class="section" style="min-height:80vh"><div class="pm" style="max-width:900px;margin:auto"><div><img id="g-img" alt=""></div>
+<div id="g-body"><p class="muted">Loading your gift…</p></div></div></section></main>
+<script>
+const $=id=>document.getElementById(id), token=new URLSearchParams(location.search).get('t')||'';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function api(path,opt){const r=await fetch('/api'+path,opt);const d=await r.json().catch(()=>({}));if(!r.ok)throw new Error(d.error||'Something went wrong.');return d}
+(async()=>{try{const g=await api('/gifts/public?token='+encodeURIComponent(token));let ph={};try{ph=await api('/photos')}catch(_){}const sl=String(g.product).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');$('g-img').src=ph[sl]||g.imageUrl||'/images/fallback.svg';
+ if(g.expired||g.status!=='PENDING'){$('g-body').innerHTML=`<p class="eyebrow">A GIFT FOR ${esc(g.recipient.toUpperCase())}</p><h2>${g.expired?'This link has expired':'Thank you, this link was already used'}</h2><p class="muted">${g.expired?'Gift links last 72 hours. Ask '+esc(g.buyer)+' to send a new one.':'Your size has been shared with '+esc(g.buyer)+'.'}</p>`;return}
+ $('g-body').innerHTML=`<p class="eyebrow">A GIFT FOR YOU</p><h2>Hi ${esc(g.recipient)},<br><em>${esc(g.buyer)} is sending you something.</em></h2><p class="muted" style="margin:14px 0 6px">${esc(g.product)} · ${esc(g.brand)}. Share your size so it fits perfectly. ${esc(g.buyer)} will only see the resulting size, never your measurements.</p>
+ <form id="gf" class="form-grid" style="margin-top:14px"><label>Bust / chest (cm)<input id="b" type="number" step="0.1" required></label><label>Waist (cm)<input id="w" type="number" step="0.1" required></label><label>Hips (cm)<input id="h" type="number" step="0.1" required></label><label>Fit preference<select id="p"><option value="REGULAR">Regular</option><option value="LOOSE">Relaxed / loose</option></select></label><button class="btn btn-dark full" type="submit">Share my size ↗</button></form><p id="gm" class="small-message" style="margin-top:12px"></p>`;
+ $('gf').addEventListener('submit',async e=>{e.preventDefault();try{const r=await api('/gifts/respond',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token,bustCm:+$('b').value,waistCm:+$('w').value,hipsCm:+$('h').value,fitPreference:$('p').value})});$('gf').remove();$('gm').innerHTML='<strong style="font:26px Playfair Display,serif">Size '+esc(r.size)+'</strong><br>'+esc(r.message)}catch(err){$('gm').textContent=err.message}});
+}catch(e){$('g-body').innerHTML='<h2>Gift link not found</h2><p class="muted">'+esc(e.message)+'</p>'}})();
+</script></body></html>
